@@ -2,7 +2,7 @@
 
 A web platform that connects students, colleges and industry to map skills, match them against real job-role requirements, and streamline internships and placements.
 
-**Live demo:** [paste your published link here]
+**Live demo:** https://skillbridge-1925.ai.studio
 
 ## Problem
 Graduates often lack the skills industry needs, colleges have little visibility into current skill demand, and internship and placement processes are scattered across emails, spreadsheets and separate portals.
