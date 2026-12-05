@@ -1,0 +1,6 @@
+{
+  "name": "SkillBridge",
+  "description": "Academia-industry collaboration portal for skill mapping, internships, and campus placements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
